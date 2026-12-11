@@ -1,0 +1,173 @@
+body {
+    font-family: Charter, 'Bitstream Charter', 'Sitka Text', Cambria, serif;
+    margin: 0;
+    padding: 0;
+    background-color: #faf8f5;
+}
+
+header {
+    background-color: #14213d;
+    color: #fff;
+    padding: 25px 0 0 0;
+    text-align: center;
+    font-size: 16px;
+}
+
+header h1 {
+    font-weight: normal;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin: 10px 0 20px 0;
+}
+
+.logo img {
+    width: 300px;
+    height: auto;
+}
+
+nav {
+    border-top: 1px solid #fff;
+    padding: 15px 0;
+}
+
+nav ul {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    list-style: none;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    padding: 10px 25px;
+    font-size: 16px;
+    font-family: system-ui, -apple-system, sans-serif;
+}
+
+nav a:hover {
+    color: #fca311;
+}
+
+main {
+    text-align: center;
+    padding: 40px 20px;
+    font-size: 20px;
+}
+
+main p {
+    text-align: left;
+    max-width: 65ch;
+    margin: 0 auto 20px auto;
+    line-height: 1.6;
+}
+
+
+.bilder {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+.bilder img {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+
+/* Kontaktuppgifterna ovanför formuläret */
+.contact-info {
+    margin: 20px 0 40px 0;
+    line-height: 1.6;
+    font-family: system-ui, -apple-system, sans-serif;
+    font-size: 16px;
+}
+
+/* Själva formulärlådan */
+form {
+    max-width: 500px;
+    margin: 0 auto;
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    text-align: left;
+}
+
+form label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    font-family: system-ui, -apple-system, sans-serif;
+    font-size: 14px;
+}
+
+/* Skrivrutorna */
+form input,
+form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, sans-serif;
+}
+
+/* knappen i färg som menyn */
+form button {
+    background-color: #14213d;
+    color: #fff;
+    border: none;
+    padding: 12px 25px;
+    font-size: 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    /* Gör att muspekaren blir en hand */
+}
+
+form button:hover {
+    background-color: #fca311;
+    color: #14213d;
+}
+
+/* Mobilanpassning */
+@media (max-width: 600px) {
+
+    /*Stapla menyn på höjden*/
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    /*Gör loggan lite mindre så den får plats */
+    .logo img {
+        width: 150px;
+    }
+
+    /*Stapla de två bilderna på startsidan under varandra */
+    .bilder {
+        flex-direction: column;
+        align-items: center;
+    }
+
+}
+
+footer {
+    background-color: #14213d;
+    color: #fff;
+    text-align: center;
+    padding: 20px 0;
+    font-size: 14px;
+}
+
+iframe {
+    width: 100%;
+    max-width: 600px;
+}
